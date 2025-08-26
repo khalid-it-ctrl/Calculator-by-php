@@ -1,0 +1,38 @@
+*{
+    background-color: rgb(125, 153, 106);
+   display:list-item;
+}
+.divv{
+    display: flex;
+    height: 100px;
+}
+.for{
+    border: dashed;
+    padding: 50px;
+    margin: auto;
+    color: rgb(82, 24, 148);
+margin: auto;
+border-radius: 50px;
+
+}
+h2{
+    color: blue;
+    text-align:left;
+}
+title{
+   text-align: center;
+   font-size: 50px;
+}
+#op{
+    background-color: blue;
+  margin: auto;
+}
+#ss{
+    margin: auto;
+}
+#name{
+    border: dashed;
+}
+#number{
+    border: dashed;
+}
